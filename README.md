@@ -92,9 +92,9 @@ Aplicación web desarrollada con HTML, CSS y JavaScript que analiza las respuest
 
 <div align="center">
 
-![Sara's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight)
+![Sara's GitHub Stats](https://github-readme-stats.vercel.app/api?username=s4r40lO&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=s4r40l&layout=compact&theme=tokyonight)
 
 </div>
 
