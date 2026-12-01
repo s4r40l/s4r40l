@@ -71,7 +71,7 @@ Aplicación web desarrollada con HTML, CSS y JavaScript que analiza las respuest
 
 - 🎓 CFGM Sistemas Microinformáticos y Redes (SMR)
 - 💻 CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)
-- 🚀 Próxima estudiante del Grado en Ingeniería Informática (UOC)
+- 🚀 Máster en Análisis de Datos & Inteligencia Artificial
 
 ---
 
