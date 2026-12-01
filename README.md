@@ -88,16 +88,6 @@ Aplicación web desarrollada con HTML, CSS y JavaScript que analiza las respuest
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-![Sara's GitHub Stats](/users/s4r40l/contributions)
-
-</div>
-
----
-
 ## 🌐 Contacto
 
 📧 Email: s4r40l1v4@gmail.com
