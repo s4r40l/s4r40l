@@ -51,15 +51,18 @@ Apasionada por la programación, el aprendizaje continuo y la creación de soluc
 
 ### Bases de Datos
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Herramientas
+### Herramientas y Entornos
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
@@ -76,16 +79,11 @@ Aplicación web desarrollada con HTML, CSS y JavaScript que analiza las respuest
 
 ---
 
-## 📚 Actualmente aprendiendo
+## 🎓 Formación
 
-- ✅ Java orientado a objetos
-- ✅ JavaScript y manipulación del DOM
-- ✅ Python
-- ✅ MongoDB y Mongoose
-- ✅ SQL y NoSQL
-- 🔄 Flutter
-- 🔄 Arquitectura de software
-- 🔄 Buenas prácticas de desarrollo
+- 🎓 CFGM Sistemas Microinformáticos y Redes (SMR)
+- 💻 CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)
+- 🚀 Próxima estudiante del Grado en Ingeniería Informática (UOC)
 
 ---
 
