@@ -16,19 +16,6 @@ Apasionada por la programación, el aprendizaje continuo y la creación de soluc
 
 💡 Disfruto desarrollando aplicaciones tanto de escritorio como web, explorando nuevas tecnologías y enfrentándome a retos que me permitan seguir creciendo profesionalmente.
 
-🌱 Durante mi formación y proyectos personales he trabajado con:
-
-- ☕ Java
-- 🌐 JavaScript
-- 🐍 Python
-- 📱 Kotlin
-- 🎯 Dart & Flutter
-- 🤖 Android Studio
-- 🍃 MongoDB
-- 🗄️ SQL / MySQL
-- 🎨 HTML, CSS y Bootstrap
-- 🔧 Git y GitHub
-
 🎯 Mi objetivo es especializarme en el desarrollo de software y participar en proyectos innovadores donde pueda seguir aprendiendo y aportando valor.
 
 ---
