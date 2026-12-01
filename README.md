@@ -74,9 +74,6 @@ Aplicación web para la gestión de invitados de una boda. Permite consultar inf
 ### 🎲 RareScore
 Aplicación web desarrollada con HTML, CSS y JavaScript que analiza las respuestas de un formulario para determinar la rareza estadística de determinados rasgos físicos.
 
-### 💡 Sistema domótico con Raspberry Pi
-Proyecto de automatización desarrollado en Raspberry Pi que permite controlar LEDs desde una interfaz web y consultar su estado mediante un bot de Telegram.
-
 ---
 
 ## 📚 Actualmente aprendiendo
@@ -106,11 +103,9 @@ Proyecto de automatización desarrollado en Raspberry Pi que permite controlar L
 
 ## 🌐 Contacto
 
-📧 Email: tuemail@correo.com
+📧 Email: s4r40l1v4@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/tuusuario
-
-🐙 GitHub: https://github.com/TU_USUARIO
+🐙 GitHub: https://github.com/s4r40l
 
 ---
 
