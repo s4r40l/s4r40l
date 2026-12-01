@@ -4,26 +4,32 @@
 
 ### 💻 Desarrolladora de Software | 🎓 Estudiante de DAM
 
+Apasionada por la programación, el aprendizaje continuo y la creación de soluciones que aporten valor real.
+
 </div>
 
 ---
 
 ## 🚀 Sobre mí
 
-🎓 Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)**.
+🎓 Actualmente estoy finalizando el ciclo de **Desarrollo de Aplicaciones Multiplataforma (DAM)**.
 
-💡 Me apasiona el desarrollo de software y la creación de aplicaciones útiles y bien diseñadas.
+💡 Disfruto desarrollando aplicaciones tanto de escritorio como web, explorando nuevas tecnologías y enfrentándome a retos que me permitan seguir creciendo profesionalmente.
 
-🌱 Actualmente estoy profundizando en:
+🌱 Durante mi formación y proyectos personales he trabajado con:
 
 - ☕ Java
 - 🌐 JavaScript
 - 🐍 Python
+- 📱 Kotlin
+- 🎯 Dart & Flutter
+- 🤖 Android Studio
 - 🍃 MongoDB
-- 🗄️ SQL
-- 🎨 Desarrollo Web
+- 🗄️ SQL / MySQL
+- 🎨 HTML, CSS y Bootstrap
+- 🔧 Git y GitHub
 
-🎯 Mi objetivo es seguir creciendo como desarrolladora y construir proyectos que aporten valor real.
+🎯 Mi objetivo es especializarme en el desarrollo de software y participar en proyectos innovadores donde pueda seguir aprendiendo y aportando valor.
 
 ---
 
@@ -34,14 +40,16 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-### Frontend
+### Desarrollo Web
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### Backend y Bases de Datos
+### Bases de Datos
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -50,39 +58,59 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
 ---
 
-## 💼 Proyectos Destacados
+## 💼 Proyectos destacados
 
 ### 🎵 RIPA
-Proyecto intermodular DAM combinando desarrollo web, documentación y gestión de datos.
+Proyecto intermodular de DAM que combina desarrollo web, gestión de bases de datos y documentación técnica.
+
+### 💍 Wedding Web
+Aplicación web para la gestión de invitados de una boda. Permite consultar información del evento y confirmar asistencia, sincronizando los datos mediante la API de Notion.
+
+### 🎲 RareScore
+Aplicación web desarrollada con HTML, CSS y JavaScript que analiza las respuestas de un formulario para determinar la rareza estadística de determinados rasgos físicos.
+
+### 💡 Sistema domótico con Raspberry Pi
+Proyecto de automatización desarrollado en Raspberry Pi que permite controlar LEDs desde una interfaz web y consultar su estado mediante un bot de Telegram.
 
 ---
 
 ## 📚 Actualmente aprendiendo
 
-```text
-✅ Java Orientado a Objetos
-✅ JavaScript DOM
-✅ Python
-✅ MongoDB + Mongoose
-✅ SQL
-✅ noSQL
-🔄 Frameworks modernos
-🔄 Buenas prácticas de desarrollo
-```
+- ✅ Java orientado a objetos
+- ✅ JavaScript y manipulación del DOM
+- ✅ Python
+- ✅ MongoDB y Mongoose
+- ✅ SQL y NoSQL
+- 🔄 Flutter
+- 🔄 Arquitectura de software
+- 🔄 Buenas prácticas de desarrollo
 
 ---
 
-## 🌐 Encuéntrame aquí
+## 📊 Estadísticas de GitHub
 
-<p align="center">
-<a href="https://github.com/TU_USUARIO">
-<img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github">
-</a>
-</p>
+<div align="center">
+
+![Sara's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight)
+
+</div>
+
+---
+
+## 🌐 Contacto
+
+📧 Email: tuemail@correo.com
+
+💼 LinkedIn: https://linkedin.com/in/tuusuario
+
+🐙 GitHub: https://github.com/TU_USUARIO
 
 ---
 
@@ -90,4 +118,4 @@ Proyecto intermodular DAM combinando desarrollo web, documentación y gestión d
 
 ### ⭐ Gracias por visitar mi perfil ⭐
 
-</div>
+Siempre estoy abierta a aprender
